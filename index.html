@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Музична школа - Репетиційний трекер</title>
+   
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>🎹 Панель репетицій музичної школи</h1>
+
+        <section class="component-box">
+            <h2>⏱️ Метроном</h2>
+            <div class="control-group">
+                <label for="bpm-slider">Темп (BPM): <span id="bpm-value">120</span></label>
+                <input type="range" id="bpm-slider" min="40" max="240" value="120">
+            </div>
+            
+            <div class="visual-beat-container">
+                <div id="beat-indicator" class="beat-indicator"></div>
+            </div>
+
+            <button id="metronome-toggle" class="btn btn-start">Старт</button>
+        </section>
+
+        <section class="component-box">
+            <h2>⏳ Таймер репетиції</h2>
+            <div class="control-group">
+                <label for="timer-input">Час репетиції (хвилини):</label>
+                <input type="number" id="timer-input" min="1" max="180" value="15">
+                <!-- Клас hidden обов'язково приховає помилку на старті -->
+                <span id="timer-error" class="error-message hidden">Будь ласка, вкажіть час від 1 до 180 хв.</span>
+            </div>
+
+            <div class="timer-display">
+                <span id="time-display">15:00</span>
+            </div>
+
+            <div class="button-group">
+                <button id="timer-toggle" class="btn btn-start">Почати заняття</button>
+                <button id="timer-reset" class="btn btn-reset">Скинути</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
+
